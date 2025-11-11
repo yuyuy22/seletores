@@ -1,0 +1,21 @@
+<html>
+    <head>
+        <title>Seletores</title>
+    </head>
+    <body>
+        <p id="msg" style='color: red'> Olá mundo</p>
+        <input type='text' id='texto' />
+        <button id='btn'>Verificar</button>
+        <script>
+
+
+            const p = document.getElementById('msg');
+            const texto = document.getElementById('texto');
+            const botao = document.getElementById('btn');
+            botao.onclick = () => {
+                p.textContent = texto.value;
+                p.style.color = texto.value;
+            } 
+           </script>
+    </body>
+</html>
